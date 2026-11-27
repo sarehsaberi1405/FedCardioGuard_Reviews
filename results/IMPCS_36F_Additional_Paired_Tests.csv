@@ -1,0 +1,8 @@
+Comparison,MedianPairedAccuracyDifference,PositiveSubjects,NegativeSubjects,Ties,WilcoxonTwoSidedP
+P1R minus General,0.02180556310099452,29,4,3,4.119613902711729e-05
+P1R minus Personal,0.0,15,15,6,0.6435165948165775
+P1R minus Collaborative,0.0,14,12,10,0.3036396834796463
+Collaborative minus General,0.022495857524126972,31,2,3,2.5778479828681036e-05
+Normal: EmergencyOnly minus RandomFoldBudget HRR,0.0,17,12,7,0.11199148595825233
+PublicHealthEmergency: EmergencyOnly minus AlwaysOff HRR,0.05375180375180377,23,0,13,2.7015948487105512e-05
+PublicHealthEmergency: EmergencyOnly minus RandomFoldBudget HRR,0.013354700854700807,20,3,13,0.002603199399433283

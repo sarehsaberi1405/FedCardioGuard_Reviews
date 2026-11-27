@@ -1,0 +1,4 @@
+Comparison,MeanSubjectAccuracyDiff,MedianSubjectAccuracyDiff,ImprovedSubjects,WorseSubjects,TiedSubjects,PairedPExploratory,Method
+P1R_minus_Personal,-0.0120177950057306,0,15,15,6,0.643516594816578,Wilcoxon_signed_rank
+P1R_minus_General,0.035504057852736,0.0218055631009941,29,4,3,4.11961390271174e-05,Wilcoxon_signed_rank
+P1R_minus_Collaborative,0.00103590879909721,0,14,12,10,0.303659179040608,Wilcoxon_signed_rank

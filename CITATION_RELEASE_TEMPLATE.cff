@@ -1,0 +1,8 @@
+cff-version: 1.2.0
+message: "Cite the verified archived release once available; a DOI has not yet been assigned."
+title: "IMPCS: Reliability-Aware Collaborative Edge–Server Framework for Wearable Physiological Monitoring"
+type: software
+license: MIT
+repository-code: "https://github.com/saarehsaberi1405/IMPCS_Matlab_Reproducibility"
+# TODO: Insert verified authors, exact tag and release date after approval.
+# TODO: Add doi ONLY after Zenodo has issued a real DOI.

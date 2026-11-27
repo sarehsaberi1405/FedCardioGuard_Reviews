@@ -1,0 +1,7 @@
+Sweep,ParameterIndex,Value,Context,Windows,Sent,TransmissionReduction,HighRiskRetention,MissedHighRisk
+QC_SensorRisk,0,0,PublicHealthEmergency,8860,8301,0.0630925507900677,0.976002742543709,70
+QC_SensorRisk,0,0.5,PublicHealthEmergency,8860,8560,0.0338600451467269,0.990401097017484,28
+QC_SensorRisk,0,1,PublicHealthEmergency,8860,8607,0.0285553047404064,0.991772368872129,24
+QC_SensorCaution,0,0,PublicHealthEmergency,8860,8301,0.0630925507900677,0.976002742543709,70
+QC_SensorCaution,0,0.5,PublicHealthEmergency,8860,8607,0.0285553047404064,0.991772368872129,24
+QC_SensorCaution,0,1,PublicHealthEmergency,8860,8607,0.0285553047404064,0.991772368872129,24
